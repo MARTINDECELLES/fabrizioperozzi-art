@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://fabrizioperozzi.art/sitemap.xml
+Sitemap: https://fabrizioperozzi.art/sitemap-images.xml
