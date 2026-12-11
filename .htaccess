@@ -10,3 +10,7 @@ ExpiresByType application/javascript "access plus 1 day"
 <IfModule mod_deflate.c>
 AddOutputFilterByType DEFLATE text/html text/plain text/css application/javascript application/xml image/svg+xml
 </IfModule>
+
+# Retired studio pages
+RedirectMatch 301 ^/atelier/?$ /biographie/
+RedirectMatch 301 ^/en/studio/?$ /en/biography/
